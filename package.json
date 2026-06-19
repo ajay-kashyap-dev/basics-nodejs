@@ -1,0 +1,15 @@
+{
+  "name": "nodejs-crash-kammu",
+  "version": "1.0.0",
+  "description": "",
+  "license": "MIT",
+  "author": "Kamu Kashyap",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon --env-file=.env server2.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
